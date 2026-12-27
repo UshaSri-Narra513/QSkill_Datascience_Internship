@@ -1,0 +1,1001 @@
+Student_ID,Gender,Ethnicity,Study_Hours_per_Week,Attendance_Rate,Previous_Scores,Parental_Education_Level,Internet_Access_at_Home,Extracurricular_Activities,Final_Exam_Score
+1,Male,Group C,39,83,51,Masters,Yes,No,84
+2,Male,Group D,29,76,66,High School,No,No,71
+3,Male,Group C,15,66,47,Bachelors,No,Yes,43
+4,Female,Group E,8,92,64,Bachelors,No,No,63
+5,Female,Group A,21,93,85,High School,Yes,No,87
+6,Female,Group A,39,100,43,PhD,No,No,72
+7,Female,Group A,19,73,72,Bachelors,Yes,Yes,60
+8,Male,Group C,23,74,40,PhD,No,No,66
+9,Male,Group C,11,56,58,Bachelors,No,No,55
+10,Female,Group B,11,55,70,Bachelors,No,Yes,63
+11,Female,Group B,24,73,55,PhD,No,Yes,62
+12,Female,Group A,36,82,53,Bachelors,Yes,No,69
+13,Male,Group E,24,98,92,PhD,Yes,Yes,78
+14,Male,Group B,3,78,87,High School,No,No,56
+15,Male,Group B,22,92,44,PhD,No,Yes,56
+16,Female,Group C,2,71,80,High School,Yes,Yes,51
+17,Female,Group E,24,75,65,Bachelors,Yes,No,64
+18,Male,Group A,30,77,67,PhD,Yes,No,81
+19,Female,Group B,38,99,41,Bachelors,Yes,No,68
+20,Male,Group E,2,70,89,PhD,No,Yes,48
+21,Female,Group E,21,98,45,High School,No,No,57
+22,Male,Group A,33,56,48,High School,Yes,No,57
+23,Female,Group E,12,66,72,PhD,Yes,No,56
+24,Male,Group E,22,69,80,High School,Yes,No,73
+25,Male,Group E,25,90,64,Bachelors,Yes,No,74
+26,Male,Group B,27,98,87,Bachelors,Yes,Yes,95
+27,Male,Group A,28,69,52,Masters,Yes,No,57
+28,Male,Group E,16,71,48,High School,No,No,63
+29,Male,Group E,15,77,92,Bachelors,No,Yes,73
+30,Female,Group B,3,89,52,PhD,No,No,49
+31,Female,Group A,37,98,70,High School,Yes,No,83
+32,Female,Group C,7,56,80,Bachelors,Yes,No,46
+33,Male,Group B,21,50,50,High School,Yes,No,55
+34,Male,Group A,9,81,43,PhD,No,No,48
+35,Female,Group E,39,62,73,Bachelors,Yes,Yes,84
+36,Male,Group A,18,79,100,Masters,Yes,Yes,83
+37,Male,Group A,4,72,77,Masters,No,Yes,55
+38,Male,Group A,25,100,85,High School,Yes,No,86
+39,Male,Group C,14,68,43,PhD,No,Yes,44
+40,Male,Group A,9,81,77,Bachelors,No,No,63
+41,Female,Group C,26,79,58,PhD,Yes,No,66
+42,Female,Group E,2,78,45,Bachelors,No,No,45
+43,Female,Group C,20,98,73,High School,Yes,Yes,68
+44,Female,Group E,28,94,57,Bachelors,No,Yes,73
+45,Female,Group E,7,78,52,PhD,Yes,Yes,59
+46,Male,Group C,8,79,80,PhD,No,No,69
+47,Male,Group B,35,65,62,High School,Yes,Yes,72
+48,Male,Group D,14,89,58,PhD,No,No,71
+49,Male,Group A,17,68,84,Bachelors,No,Yes,61
+50,Female,Group D,36,67,50,High School,No,Yes,76
+51,Female,Group A,4,50,40,Bachelors,Yes,No,24
+52,Female,Group A,2,63,63,PhD,Yes,No,42
+53,Male,Group E,6,100,93,High School,No,Yes,67
+54,Female,Group A,4,96,46,Bachelors,Yes,Yes,54
+55,Male,Group A,29,99,64,PhD,No,Yes,86
+56,Female,Group C,18,51,60,PhD,Yes,No,54
+57,Female,Group D,26,77,54,Masters,No,No,74
+58,Male,Group C,34,98,40,PhD,Yes,Yes,77
+59,Male,Group A,10,99,51,Bachelors,No,Yes,63
+60,Female,Group E,36,79,97,High School,No,No,87
+61,Female,Group C,14,87,46,Masters,No,Yes,66
+62,Male,Group C,31,100,54,PhD,No,No,75
+63,Female,Group B,15,53,60,PhD,Yes,No,53
+64,Female,Group A,8,50,58,PhD,No,No,48
+65,Male,Group E,14,57,99,Bachelors,Yes,No,62
+66,Female,Group C,23,78,68,Masters,Yes,No,79
+67,Male,Group C,21,88,64,Bachelors,No,No,76
+68,Female,Group E,16,52,72,Masters,Yes,Yes,51
+69,Male,Group A,18,81,88,High School,Yes,No,66
+70,Female,Group B,24,59,71,Bachelors,Yes,No,59
+71,Male,Group C,26,59,88,Bachelors,No,Yes,80
+72,Female,Group B,25,68,74,High School,Yes,No,78
+73,Male,Group D,29,95,83,Masters,Yes,Yes,93
+74,Female,Group A,15,83,77,PhD,No,No,78
+75,Female,Group D,1,82,65,High School,No,Yes,52
+76,Female,Group D,25,72,50,PhD,Yes,Yes,60
+77,Female,Group D,7,77,74,PhD,No,No,48
+78,Female,Group A,9,81,47,High School,Yes,No,57
+79,Female,Group A,24,99,85,Masters,Yes,No,93
+80,Female,Group E,1,56,53,PhD,Yes,No,32
+81,Female,Group B,8,78,49,High School,No,Yes,48
+82,Female,Group B,24,57,41,Bachelors,Yes,Yes,49
+83,Male,Group E,11,50,85,Bachelors,No,Yes,48
+84,Male,Group E,17,52,48,Bachelors,No,No,54
+85,Female,Group D,8,73,42,High School,Yes,Yes,36
+86,Male,Group E,35,72,60,Bachelors,No,No,74
+87,Female,Group C,35,57,65,PhD,No,No,69
+88,Female,Group B,33,96,47,Bachelors,No,Yes,70
+89,Male,Group E,5,86,87,Bachelors,No,No,71
+90,Female,Group C,39,52,41,PhD,No,Yes,69
+91,Female,Group C,28,100,45,Bachelors,Yes,No,61
+92,Male,Group C,7,82,67,PhD,No,Yes,52
+93,Male,Group C,9,77,92,Bachelors,Yes,No,70
+94,Female,Group D,8,96,68,PhD,Yes,Yes,57
+95,Male,Group C,12,57,65,Bachelors,Yes,Yes,44
+96,Male,Group D,34,83,64,PhD,Yes,No,68
+97,Female,Group D,33,84,51,High School,Yes,No,71
+98,Male,Group C,23,81,44,PhD,Yes,Yes,70
+99,Male,Group B,24,73,73,Bachelors,No,No,64
+100,Female,Group C,37,63,87,Bachelors,No,No,74
+101,Male,Group C,35,81,76,Masters,No,No,88
+102,Male,Group C,22,95,54,PhD,Yes,Yes,59
+103,Female,Group B,27,92,83,High School,No,Yes,81
+104,Female,Group A,35,65,75,PhD,No,No,68
+105,Female,Group A,1,53,54,PhD,No,No,43
+106,Male,Group D,35,86,82,High School,Yes,Yes,92
+107,Female,Group D,37,70,87,PhD,No,No,93
+108,Female,Group B,14,63,62,High School,Yes,Yes,51
+109,Male,Group E,3,80,45,High School,No,No,45
+110,Female,Group A,1,97,85,PhD,Yes,No,68
+111,Female,Group D,5,67,89,PhD,Yes,No,57
+112,Female,Group A,26,56,83,Bachelors,Yes,Yes,66
+113,Female,Group B,14,59,98,Bachelors,No,Yes,67
+114,Male,Group B,39,56,82,Masters,No,Yes,73
+115,Female,Group E,27,82,84,Masters,Yes,Yes,88
+116,Female,Group E,9,72,60,PhD,No,No,59
+117,Male,Group B,15,70,62,High School,Yes,No,54
+118,Female,Group D,15,68,82,Masters,Yes,Yes,75
+119,Male,Group A,26,97,94,PhD,No,No,96
+120,Male,Group C,13,68,55,Masters,No,No,46
+121,Male,Group E,32,85,86,High School,No,Yes,88
+122,Female,Group C,39,78,92,PhD,Yes,No,100
+123,Male,Group D,32,67,99,High School,Yes,No,89
+124,Male,Group E,4,51,54,PhD,No,Yes,37
+125,Male,Group C,30,50,64,Masters,Yes,No,75
+126,Female,Group D,37,96,75,Bachelors,No,No,92
+127,Female,Group A,23,54,50,Masters,Yes,No,64
+128,Female,Group D,39,69,90,Masters,No,Yes,91
+129,Female,Group E,15,60,54,Bachelors,No,Yes,50
+130,Female,Group B,29,91,43,Bachelors,Yes,No,65
+131,Female,Group A,36,51,60,PhD,No,No,74
+132,Female,Group C,13,52,52,PhD,No,No,38
+133,Male,Group E,32,72,61,High School,Yes,Yes,64
+134,Male,Group B,7,61,58,High School,No,Yes,44
+135,Male,Group D,22,69,73,Masters,Yes,Yes,68
+136,Male,Group B,28,54,53,Bachelors,No,No,50
+137,Female,Group E,2,86,100,High School,Yes,No,66
+138,Male,Group E,6,87,43,Masters,No,No,57
+139,Male,Group B,28,79,87,Bachelors,No,No,73
+140,Male,Group D,28,58,92,PhD,No,No,72
+141,Male,Group B,20,83,91,Masters,No,Yes,73
+142,Female,Group E,30,93,85,PhD,Yes,No,95
+143,Female,Group E,11,84,66,High School,Yes,No,67
+144,Female,Group C,28,71,68,High School,Yes,No,71
+145,Male,Group C,25,93,86,Bachelors,Yes,Yes,90
+146,Female,Group A,39,73,67,Masters,Yes,No,74
+147,Male,Group E,33,66,74,PhD,Yes,Yes,84
+148,Female,Group C,1,59,47,Bachelors,Yes,Yes,37
+149,Female,Group B,27,79,55,High School,No,Yes,68
+150,Female,Group D,13,95,81,High School,No,Yes,70
+151,Female,Group B,3,72,75,Masters,No,Yes,51
+152,Female,Group D,39,81,69,PhD,No,No,81
+153,Male,Group C,6,66,57,Masters,Yes,No,40
+154,Female,Group A,8,99,41,PhD,Yes,Yes,46
+155,Male,Group B,27,100,88,PhD,Yes,Yes,97
+156,Male,Group B,9,66,52,Masters,No,Yes,45
+157,Male,Group B,37,63,43,Bachelors,Yes,No,64
+158,Male,Group D,33,58,65,Masters,No,No,74
+159,Male,Group C,24,89,64,Masters,Yes,Yes,76
+160,Female,Group B,15,51,69,High School,Yes,No,60
+161,Female,Group B,32,94,50,High School,Yes,No,77
+162,Female,Group A,32,74,46,Masters,Yes,Yes,63
+163,Female,Group A,24,88,70,Masters,No,Yes,81
+164,Male,Group C,12,58,83,High School,No,No,59
+165,Female,Group C,39,71,49,PhD,Yes,No,81
+166,Female,Group E,2,92,78,Masters,No,No,55
+167,Male,Group A,3,95,52,Bachelors,Yes,Yes,53
+168,Male,Group E,37,53,70,Bachelors,Yes,Yes,64
+169,Female,Group D,17,75,46,Bachelors,Yes,Yes,50
+170,Female,Group E,2,78,95,Masters,Yes,No,68
+171,Male,Group B,2,94,88,PhD,No,No,57
+172,Female,Group E,28,83,81,PhD,Yes,Yes,82
+173,Female,Group C,23,72,100,High School,Yes,No,72
+174,Female,Group D,37,86,81,Masters,No,Yes,95
+175,Female,Group B,32,60,95,PhD,Yes,No,82
+176,Male,Group E,33,55,75,Masters,No,Yes,70
+177,Male,Group D,1,67,59,High School,Yes,No,40
+178,Male,Group D,19,70,43,High School,Yes,No,43
+179,Female,Group B,2,91,93,High School,Yes,Yes,56
+180,Female,Group E,26,85,46,Bachelors,Yes,Yes,62
+181,Female,Group D,32,90,93,Masters,Yes,Yes,84
+182,Female,Group D,6,87,40,High School,Yes,Yes,52
+183,Female,Group A,32,83,83,Masters,No,Yes,84
+184,Male,Group D,4,66,95,Bachelors,Yes,No,55
+185,Female,Group A,11,86,84,Bachelors,No,Yes,61
+186,Female,Group E,17,74,81,High School,No,Yes,63
+187,Male,Group E,38,87,86,High School,Yes,Yes,94
+188,Female,Group E,24,61,98,PhD,No,Yes,85
+189,Male,Group C,5,72,52,Masters,Yes,Yes,44
+190,Male,Group E,34,91,94,High School,No,No,93
+191,Male,Group D,6,71,61,PhD,Yes,Yes,50
+192,Male,Group B,22,70,93,Masters,No,Yes,79
+193,Male,Group A,11,76,60,High School,No,Yes,61
+194,Female,Group C,16,80,61,PhD,Yes,No,51
+195,Male,Group E,33,55,67,PhD,No,No,72
+196,Male,Group E,9,76,48,Masters,Yes,Yes,59
+197,Female,Group B,6,89,65,PhD,Yes,Yes,68
+198,Female,Group B,16,83,48,Masters,Yes,No,59
+199,Male,Group C,29,61,54,Masters,Yes,No,54
+200,Female,Group A,3,94,49,Masters,Yes,No,43
+201,Female,Group E,20,56,63,Bachelors,No,Yes,53
+202,Male,Group C,36,59,97,PhD,No,Yes,79
+203,Male,Group D,19,94,96,Masters,No,No,74
+204,Female,Group D,26,66,100,High School,Yes,Yes,71
+205,Male,Group C,3,75,81,Bachelors,No,No,50
+206,Male,Group E,19,70,47,Bachelors,No,No,64
+207,Female,Group C,20,77,63,PhD,No,No,55
+208,Male,Group E,32,95,55,Masters,No,Yes,70
+209,Male,Group B,7,51,88,PhD,No,No,48
+210,Male,Group C,33,92,65,Bachelors,Yes,No,78
+211,Male,Group E,39,50,66,Masters,Yes,Yes,82
+212,Male,Group C,18,100,76,High School,No,No,70
+213,Female,Group C,1,85,43,Masters,Yes,Yes,50
+214,Female,Group E,11,100,89,Bachelors,Yes,No,69
+215,Male,Group E,28,75,63,High School,No,Yes,78
+216,Female,Group A,25,78,58,Masters,No,No,68
+217,Male,Group C,23,70,75,High School,Yes,No,69
+218,Male,Group D,31,60,99,High School,No,No,73
+219,Male,Group C,30,89,78,Bachelors,Yes,No,86
+220,Male,Group C,35,60,49,High School,Yes,No,67
+221,Male,Group E,7,85,64,PhD,No,Yes,58
+222,Female,Group C,16,98,57,Bachelors,Yes,Yes,63
+223,Female,Group C,26,88,58,PhD,Yes,No,80
+224,Male,Group D,2,89,75,High School,Yes,No,49
+225,Female,Group E,1,84,49,PhD,No,No,38
+226,Male,Group C,12,83,72,Masters,No,Yes,64
+227,Female,Group B,5,96,94,High School,No,Yes,75
+228,Male,Group A,37,73,89,Masters,No,No,97
+229,Female,Group D,32,71,44,PhD,Yes,Yes,54
+230,Male,Group C,9,54,86,Masters,No,No,68
+231,Male,Group B,35,82,88,High School,No,No,80
+232,Female,Group C,19,85,74,Masters,No,No,79
+233,Female,Group C,16,96,83,PhD,No,Yes,66
+234,Male,Group E,3,69,73,PhD,Yes,No,50
+235,Female,Group E,20,68,72,PhD,Yes,No,73
+236,Male,Group E,24,84,94,High School,Yes,No,86
+237,Female,Group B,33,92,60,PhD,No,Yes,85
+238,Female,Group C,24,66,56,High School,No,Yes,61
+239,Male,Group A,11,94,61,Masters,Yes,Yes,66
+240,Female,Group D,8,92,87,PhD,No,No,75
+241,Female,Group E,36,83,76,Masters,No,Yes,78
+242,Male,Group E,38,58,54,Bachelors,Yes,No,70
+243,Female,Group C,20,75,74,Masters,Yes,Yes,68
+244,Male,Group C,35,51,67,Bachelors,No,No,74
+245,Male,Group B,25,58,46,Masters,No,Yes,48
+246,Male,Group B,35,58,71,High School,No,No,64
+247,Male,Group E,25,89,50,Masters,Yes,Yes,76
+248,Male,Group C,29,66,49,High School,Yes,Yes,68
+249,Female,Group A,18,50,48,High School,Yes,Yes,40
+250,Male,Group D,18,74,53,PhD,Yes,No,49
+251,Male,Group C,2,92,52,High School,No,Yes,42
+252,Female,Group C,35,89,100,Bachelors,Yes,Yes,92
+253,Female,Group B,16,91,96,PhD,Yes,Yes,82
+254,Female,Group D,36,74,64,PhD,No,Yes,73
+255,Male,Group E,33,88,41,Masters,No,No,64
+256,Male,Group C,4,84,74,High School,No,Yes,56
+257,Male,Group E,33,52,46,High School,Yes,No,69
+258,Female,Group C,14,99,60,Bachelors,No,No,55
+259,Male,Group E,21,86,57,Masters,No,No,62
+260,Female,Group D,20,93,42,Masters,Yes,No,53
+261,Male,Group B,8,93,81,PhD,Yes,Yes,60
+262,Female,Group D,7,100,93,PhD,No,No,77
+263,Male,Group A,3,79,100,PhD,Yes,No,61
+264,Male,Group B,17,87,78,Bachelors,No,No,75
+265,Male,Group D,33,83,80,Bachelors,No,No,93
+266,Female,Group A,12,61,88,PhD,Yes,Yes,55
+267,Female,Group C,22,68,50,Masters,No,Yes,68
+268,Male,Group C,22,86,78,Bachelors,Yes,No,85
+269,Male,Group E,30,93,63,Masters,Yes,No,80
+270,Male,Group B,38,98,99,Masters,Yes,No,100
+271,Female,Group C,38,66,85,High School,No,Yes,87
+272,Male,Group B,8,59,58,PhD,Yes,Yes,40
+273,Male,Group C,27,98,43,High School,Yes,Yes,69
+274,Male,Group E,27,96,65,PhD,No,Yes,82
+275,Male,Group D,34,61,77,PhD,No,Yes,72
+276,Female,Group E,21,65,81,Masters,No,No,67
+277,Female,Group A,30,73,71,PhD,No,Yes,66
+278,Male,Group C,33,68,78,Masters,Yes,Yes,80
+279,Male,Group A,28,57,84,Masters,Yes,No,77
+280,Female,Group A,33,80,85,PhD,Yes,Yes,91
+281,Female,Group B,5,70,75,Masters,No,Yes,63
+282,Male,Group C,19,66,79,Masters,No,Yes,57
+283,Female,Group A,4,72,76,Masters,Yes,No,50
+284,Female,Group D,35,86,72,Bachelors,No,Yes,74
+285,Male,Group A,17,65,75,Masters,No,No,66
+286,Female,Group D,28,55,42,Bachelors,Yes,No,51
+287,Female,Group B,30,57,48,Bachelors,Yes,Yes,63
+288,Male,Group A,29,74,47,Masters,No,Yes,57
+289,Male,Group E,6,67,72,Masters,No,Yes,64
+290,Female,Group B,35,74,98,Bachelors,No,Yes,86
+291,Male,Group D,37,61,45,Bachelors,Yes,No,58
+292,Female,Group B,24,64,80,Masters,Yes,Yes,78
+293,Male,Group A,29,75,78,Masters,Yes,No,80
+294,Female,Group C,31,90,43,PhD,Yes,No,78
+295,Male,Group C,35,94,52,Bachelors,Yes,No,83
+296,Female,Group D,33,75,88,Bachelors,No,No,81
+297,Female,Group D,21,96,99,PhD,No,No,88
+298,Female,Group C,32,81,41,Bachelors,No,Yes,61
+299,Male,Group D,23,59,99,High School,Yes,No,81
+300,Male,Group B,33,65,44,Bachelors,Yes,No,72
+301,Female,Group E,3,56,83,PhD,Yes,Yes,55
+302,Female,Group E,18,66,66,High School,No,Yes,69
+303,Male,Group B,25,72,71,Masters,Yes,No,62
+304,Male,Group E,31,75,60,PhD,Yes,No,70
+305,Male,Group A,3,70,47,PhD,No,Yes,50
+306,Male,Group B,24,71,77,Masters,Yes,No,69
+307,Male,Group D,32,56,47,PhD,No,Yes,70
+308,Male,Group B,22,63,89,Bachelors,Yes,Yes,74
+309,Female,Group C,23,64,42,Masters,Yes,No,50
+310,Male,Group D,2,56,93,PhD,No,Yes,59
+311,Female,Group C,27,58,83,Masters,No,No,70
+312,Male,Group D,2,100,100,Masters,No,No,80
+313,Male,Group E,26,97,97,Masters,No,No,93
+314,Female,Group B,17,57,42,High School,No,Yes,56
+315,Female,Group A,33,99,61,PhD,No,No,84
+316,Male,Group D,9,72,45,High School,Yes,Yes,42
+317,Female,Group D,39,78,41,PhD,Yes,No,81
+318,Female,Group C,29,67,62,Bachelors,No,No,61
+319,Female,Group E,26,80,83,Bachelors,Yes,Yes,75
+320,Female,Group C,35,79,41,Bachelors,No,No,74
+321,Male,Group C,25,88,77,PhD,Yes,No,75
+322,Female,Group E,24,84,56,Masters,No,Yes,57
+323,Male,Group A,13,67,74,Masters,Yes,Yes,69
+324,Male,Group C,7,91,73,High School,Yes,Yes,65
+325,Male,Group C,36,88,62,High School,Yes,No,80
+326,Male,Group D,20,66,69,Bachelors,Yes,Yes,73
+327,Female,Group E,1,63,91,High School,Yes,Yes,48
+328,Female,Group B,8,80,47,PhD,No,No,47
+329,Male,Group A,16,73,61,PhD,No,Yes,62
+330,Male,Group A,14,84,83,High School,No,No,68
+331,Male,Group E,12,93,97,High School,Yes,No,69
+332,Male,Group D,23,94,75,High School,No,Yes,70
+333,Female,Group D,15,83,44,High School,Yes,No,52
+334,Male,Group E,28,52,52,Bachelors,Yes,Yes,50
+335,Female,Group D,34,86,68,Bachelors,Yes,Yes,78
+336,Male,Group A,2,92,70,High School,No,Yes,60
+337,Male,Group A,32,89,86,PhD,Yes,Yes,85
+338,Male,Group B,23,75,96,Bachelors,No,No,84
+339,Male,Group E,22,72,94,PhD,No,No,83
+340,Female,Group C,25,93,55,Masters,Yes,Yes,75
+341,Female,Group C,22,88,81,PhD,Yes,Yes,77
+342,Female,Group B,22,64,69,High School,No,No,56
+343,Male,Group B,6,98,96,Masters,No,Yes,73
+344,Male,Group D,15,53,94,Bachelors,No,No,68
+345,Female,Group B,37,78,55,Bachelors,No,Yes,82
+346,Female,Group B,33,71,51,Masters,No,No,78
+347,Male,Group C,8,74,56,PhD,No,No,61
+348,Male,Group D,5,62,55,Bachelors,Yes,No,39
+349,Female,Group B,39,67,51,High School,No,Yes,77
+350,Male,Group B,4,82,47,Masters,No,Yes,56
+351,Male,Group D,6,65,59,High School,No,Yes,42
+352,Female,Group E,32,94,42,Masters,No,Yes,63
+353,Male,Group D,30,91,55,Bachelors,Yes,Yes,74
+354,Female,Group C,35,93,69,PhD,Yes,No,74
+355,Male,Group E,16,51,84,Masters,No,No,72
+356,Female,Group A,13,84,62,Masters,No,No,58
+357,Male,Group D,30,91,67,High School,No,No,76
+358,Female,Group C,19,83,90,Bachelors,Yes,No,69
+359,Female,Group E,17,79,79,High School,Yes,No,61
+360,Female,Group D,19,62,93,Bachelors,Yes,No,77
+361,Female,Group B,28,62,44,High School,Yes,Yes,50
+362,Male,Group D,26,67,59,Masters,Yes,No,54
+363,Male,Group A,37,81,79,High School,Yes,Yes,82
+364,Female,Group D,26,81,95,PhD,No,No,85
+365,Male,Group E,23,84,83,Bachelors,Yes,No,81
+366,Male,Group E,9,88,40,Bachelors,Yes,Yes,47
+367,Male,Group D,12,95,96,Masters,No,No,78
+368,Male,Group E,1,78,69,Bachelors,Yes,Yes,53
+369,Male,Group B,1,98,60,PhD,No,No,57
+370,Female,Group D,34,78,59,High School,Yes,Yes,78
+371,Female,Group B,32,93,45,Masters,No,No,76
+372,Female,Group B,25,65,61,PhD,No,Yes,62
+373,Female,Group C,1,93,57,Bachelors,No,Yes,60
+374,Male,Group D,16,96,47,Bachelors,No,No,69
+375,Male,Group E,39,59,78,PhD,No,No,77
+376,Female,Group B,5,79,71,High School,Yes,Yes,66
+377,Male,Group C,22,74,72,High School,Yes,No,77
+378,Male,Group D,29,88,92,Masters,No,Yes,81
+379,Female,Group D,3,69,55,Bachelors,No,No,54
+380,Male,Group A,12,54,51,PhD,No,Yes,54
+381,Female,Group A,26,50,77,High School,Yes,No,60
+382,Female,Group B,16,79,91,Masters,No,Yes,69
+383,Male,Group A,37,98,73,Bachelors,No,No,81
+384,Male,Group B,22,52,100,Bachelors,No,Yes,74
+385,Female,Group E,29,94,53,Masters,No,Yes,75
+386,Female,Group B,14,63,75,Masters,Yes,No,52
+387,Male,Group A,28,79,72,High School,No,No,76
+388,Female,Group E,5,99,62,PhD,No,Yes,50
+389,Female,Group A,30,53,89,Bachelors,Yes,Yes,66
+390,Female,Group B,5,67,84,PhD,No,Yes,56
+391,Male,Group C,12,86,41,Bachelors,No,Yes,42
+392,Female,Group D,16,74,80,Bachelors,Yes,No,64
+393,Male,Group A,26,97,60,PhD,Yes,Yes,69
+394,Female,Group B,26,50,41,Masters,Yes,Yes,47
+395,Male,Group E,21,95,66,High School,No,Yes,79
+396,Female,Group A,39,64,96,Bachelors,No,No,95
+397,Male,Group A,36,58,48,Masters,Yes,Yes,66
+398,Male,Group D,33,64,40,Bachelors,Yes,No,57
+399,Male,Group B,30,98,50,High School,Yes,No,70
+400,Female,Group C,37,73,42,Bachelors,No,No,76
+401,Female,Group E,23,53,91,High School,No,No,70
+402,Female,Group B,10,61,62,High School,Yes,No,41
+403,Male,Group E,5,86,65,Bachelors,No,No,58
+404,Female,Group A,36,86,43,Bachelors,Yes,No,78
+405,Male,Group D,34,92,57,High School,No,Yes,70
+406,Female,Group D,31,55,94,Masters,No,Yes,76
+407,Male,Group C,10,88,45,PhD,No,No,55
+408,Male,Group D,19,95,74,High School,No,Yes,65
+409,Male,Group A,32,73,61,Bachelors,Yes,Yes,77
+410,Female,Group C,1,60,82,Bachelors,No,No,54
+411,Female,Group B,5,62,54,Masters,No,Yes,53
+412,Female,Group D,4,83,61,PhD,Yes,No,58
+413,Male,Group C,16,74,99,High School,No,Yes,77
+414,Male,Group A,24,56,76,High School,Yes,No,61
+415,Female,Group E,16,53,91,PhD,Yes,No,71
+416,Female,Group E,2,57,81,High School,No,Yes,54
+417,Female,Group A,28,69,51,PhD,No,Yes,70
+418,Male,Group A,32,78,86,Bachelors,Yes,No,80
+419,Male,Group E,27,100,88,PhD,Yes,No,87
+420,Male,Group C,20,94,81,High School,Yes,No,86
+421,Male,Group E,24,95,77,PhD,No,Yes,68
+422,Male,Group A,12,59,57,Masters,Yes,Yes,46
+423,Female,Group D,35,92,84,Bachelors,Yes,Yes,99
+424,Male,Group B,33,83,74,Bachelors,Yes,Yes,91
+425,Male,Group D,33,75,69,PhD,No,No,82
+426,Male,Group D,37,90,63,High School,Yes,No,81
+427,Male,Group A,12,98,81,Masters,No,No,71
+428,Male,Group E,3,52,69,Bachelors,No,No,44
+429,Female,Group C,1,55,53,Bachelors,Yes,Yes,36
+430,Male,Group D,33,54,45,High School,No,No,55
+431,Male,Group E,10,54,42,High School,Yes,No,47
+432,Male,Group C,29,96,55,Masters,No,Yes,72
+433,Female,Group D,13,72,46,PhD,No,Yes,56
+434,Female,Group C,12,98,91,High School,Yes,No,85
+435,Female,Group E,31,58,53,PhD,Yes,Yes,71
+436,Male,Group B,2,84,48,Masters,Yes,No,42
+437,Female,Group E,35,69,54,PhD,No,Yes,68
+438,Male,Group A,23,98,60,Bachelors,No,Yes,68
+439,Male,Group C,17,91,74,PhD,Yes,No,72
+440,Female,Group B,26,84,41,Masters,Yes,Yes,62
+441,Male,Group C,8,99,66,Masters,No,No,66
+442,Male,Group C,29,67,41,Masters,No,Yes,68
+443,Male,Group D,26,66,74,PhD,No,Yes,70
+444,Female,Group A,10,73,57,Bachelors,Yes,Yes,55
+445,Male,Group C,26,52,53,High School,No,Yes,61
+446,Male,Group E,34,81,59,Bachelors,Yes,Yes,77
+447,Female,Group E,7,84,57,PhD,No,No,44
+448,Male,Group D,4,87,49,PhD,No,Yes,46
+449,Male,Group A,11,62,64,High School,Yes,No,54
+450,Female,Group A,29,96,41,PhD,Yes,Yes,76
+451,Male,Group E,36,74,64,Masters,Yes,No,78
+452,Male,Group B,25,58,100,Masters,No,Yes,74
+453,Male,Group D,21,53,93,Masters,No,No,67
+454,Male,Group D,36,63,72,Masters,No,No,86
+455,Male,Group E,10,86,75,Masters,Yes,Yes,66
+456,Female,Group E,37,83,70,PhD,No,Yes,84
+457,Female,Group B,9,60,53,High School,Yes,Yes,51
+458,Female,Group B,24,90,40,High School,Yes,No,52
+459,Female,Group A,35,52,85,Masters,Yes,No,80
+460,Male,Group D,35,77,55,PhD,No,Yes,69
+461,Male,Group D,36,78,93,Bachelors,No,Yes,83
+462,Male,Group E,18,58,85,Bachelors,Yes,No,63
+463,Male,Group A,39,52,100,PhD,No,No,90
+464,Male,Group D,32,74,91,Masters,Yes,Yes,86
+465,Female,Group A,24,83,42,High School,Yes,No,65
+466,Female,Group A,23,61,74,PhD,No,Yes,72
+467,Male,Group E,32,91,80,Bachelors,Yes,Yes,89
+468,Male,Group A,37,58,45,Bachelors,Yes,Yes,74
+469,Male,Group B,12,64,64,Bachelors,No,No,61
+470,Female,Group B,13,89,52,Masters,Yes,No,65
+471,Male,Group C,23,74,92,Bachelors,Yes,No,68
+472,Male,Group E,25,54,73,PhD,Yes,No,58
+473,Male,Group C,35,60,47,PhD,Yes,Yes,55
+474,Female,Group B,30,83,60,Bachelors,Yes,No,66
+475,Male,Group C,17,73,73,PhD,Yes,Yes,72
+476,Female,Group E,20,64,43,Bachelors,Yes,Yes,46
+477,Female,Group E,25,87,64,Bachelors,No,Yes,80
+478,Female,Group A,22,57,54,High School,No,No,60
+479,Female,Group D,13,54,43,Masters,Yes,Yes,41
+480,Female,Group A,19,97,84,Masters,Yes,Yes,87
+481,Female,Group E,36,75,99,High School,No,No,97
+482,Male,Group B,12,67,51,High School,No,Yes,40
+483,Male,Group B,19,55,71,Masters,No,No,61
+484,Male,Group A,12,86,71,Bachelors,No,No,72
+485,Female,Group E,9,97,67,Bachelors,No,No,67
+486,Male,Group B,7,62,52,Masters,Yes,Yes,43
+487,Female,Group E,28,77,70,Bachelors,No,No,70
+488,Female,Group B,14,54,53,High School,No,No,40
+489,Female,Group E,31,62,59,Bachelors,No,No,65
+490,Male,Group C,19,66,57,Bachelors,Yes,No,57
+491,Female,Group E,16,99,68,PhD,Yes,Yes,61
+492,Female,Group E,5,89,99,PhD,Yes,No,78
+493,Male,Group A,35,94,45,PhD,Yes,Yes,74
+494,Male,Group C,12,81,71,Bachelors,Yes,No,64
+495,Female,Group D,25,78,68,Masters,Yes,Yes,70
+496,Female,Group A,21,100,82,High School,No,No,83
+497,Male,Group D,36,52,41,Bachelors,Yes,Yes,68
+498,Male,Group B,23,89,99,Masters,Yes,No,93
+499,Male,Group D,16,83,62,Bachelors,No,Yes,60
+500,Female,Group E,39,89,58,High School,Yes,Yes,77
+501,Male,Group D,39,76,70,Bachelors,No,Yes,74
+502,Male,Group A,14,62,90,High School,No,No,75
+503,Male,Group A,31,94,44,Bachelors,Yes,Yes,66
+504,Female,Group D,5,82,58,High School,No,Yes,62
+505,Male,Group A,35,55,73,Bachelors,No,Yes,65
+506,Male,Group A,23,73,49,High School,No,Yes,55
+507,Male,Group D,29,68,64,PhD,No,No,61
+508,Male,Group C,11,65,41,Bachelors,Yes,Yes,50
+509,Male,Group C,18,89,50,Bachelors,No,Yes,58
+510,Female,Group B,12,77,89,Masters,Yes,Yes,59
+511,Female,Group A,9,82,100,Masters,No,No,78
+512,Female,Group D,10,97,70,High School,No,Yes,63
+513,Male,Group A,17,90,95,Bachelors,No,Yes,80
+514,Female,Group E,38,62,54,High School,Yes,Yes,63
+515,Female,Group A,7,92,48,PhD,Yes,Yes,52
+516,Female,Group A,13,94,62,Masters,Yes,No,53
+517,Male,Group C,9,74,58,High School,No,Yes,55
+518,Male,Group D,27,91,48,High School,No,Yes,72
+519,Female,Group A,2,85,74,Masters,No,No,51
+520,Female,Group C,5,76,60,Bachelors,No,No,61
+521,Male,Group B,29,87,48,High School,Yes,No,74
+522,Male,Group C,37,56,67,Masters,No,Yes,68
+523,Female,Group C,38,54,85,Bachelors,Yes,No,91
+524,Male,Group C,19,92,90,PhD,No,Yes,79
+525,Female,Group A,8,94,46,Masters,Yes,No,60
+526,Male,Group A,1,100,55,High School,Yes,Yes,46
+527,Female,Group B,22,80,55,PhD,No,No,56
+528,Female,Group E,17,72,99,Bachelors,No,Yes,77
+529,Male,Group E,7,91,72,Bachelors,Yes,No,60
+530,Female,Group E,25,59,43,Masters,No,Yes,65
+531,Female,Group B,4,81,43,Masters,No,Yes,40
+532,Female,Group E,36,92,78,Masters,Yes,Yes,89
+533,Male,Group E,6,79,79,Bachelors,Yes,Yes,51
+534,Male,Group C,31,88,56,PhD,Yes,Yes,66
+535,Male,Group A,19,80,76,Bachelors,Yes,Yes,62
+536,Female,Group A,39,67,78,High School,No,Yes,84
+537,Male,Group C,27,85,99,Bachelors,Yes,Yes,91
+538,Female,Group C,10,51,91,High School,Yes,No,58
+539,Female,Group C,26,63,68,PhD,Yes,Yes,64
+540,Male,Group A,19,62,91,Masters,No,Yes,70
+541,Male,Group E,39,78,75,Masters,Yes,No,90
+542,Female,Group C,3,61,99,Bachelors,No,Yes,53
+543,Female,Group B,13,88,77,Masters,Yes,No,58
+544,Male,Group C,28,51,78,PhD,Yes,Yes,65
+545,Male,Group D,20,81,89,Masters,No,No,67
+546,Male,Group C,28,62,76,Bachelors,Yes,No,65
+547,Female,Group A,8,95,91,PhD,Yes,Yes,67
+548,Female,Group C,39,76,100,High School,No,No,87
+549,Female,Group D,1,98,74,Bachelors,Yes,Yes,54
+550,Female,Group B,3,90,46,High School,Yes,Yes,38
+551,Female,Group E,13,66,66,PhD,Yes,Yes,47
+552,Male,Group C,28,89,67,Bachelors,Yes,Yes,80
+553,Male,Group D,25,80,61,Bachelors,No,No,77
+554,Female,Group D,33,83,53,PhD,Yes,Yes,80
+555,Female,Group B,38,73,46,Masters,No,No,70
+556,Male,Group A,6,94,76,Bachelors,Yes,No,70
+557,Male,Group C,32,84,100,Bachelors,No,Yes,83
+558,Male,Group D,21,97,61,High School,Yes,Yes,70
+559,Male,Group B,16,55,44,Masters,No,Yes,51
+560,Female,Group E,21,68,94,High School,Yes,Yes,75
+561,Male,Group D,11,79,41,High School,No,No,55
+562,Female,Group B,37,56,66,Masters,No,Yes,79
+563,Male,Group A,36,59,60,Masters,Yes,No,66
+564,Male,Group A,35,90,93,PhD,No,Yes,86
+565,Male,Group D,19,81,77,Masters,Yes,Yes,67
+566,Female,Group D,20,83,54,Bachelors,Yes,Yes,54
+567,Female,Group C,18,77,60,Masters,Yes,Yes,66
+568,Male,Group B,14,64,49,PhD,Yes,No,59
+569,Female,Group D,15,79,62,PhD,Yes,No,62
+570,Female,Group C,31,86,97,PhD,No,Yes,84
+571,Male,Group C,1,78,95,Masters,Yes,No,52
+572,Male,Group D,3,71,78,Masters,Yes,No,48
+573,Female,Group A,16,53,44,High School,Yes,Yes,52
+574,Female,Group B,23,69,40,High School,Yes,Yes,57
+575,Female,Group B,11,81,52,Bachelors,Yes,No,61
+576,Male,Group A,12,85,60,High School,Yes,No,53
+577,Male,Group D,10,99,65,Bachelors,No,No,56
+578,Female,Group B,32,53,89,PhD,No,No,77
+579,Male,Group D,16,76,84,High School,Yes,Yes,71
+580,Male,Group D,8,66,60,Masters,No,Yes,43
+581,Female,Group C,38,61,92,High School,Yes,No,88
+582,Female,Group A,12,71,57,Bachelors,Yes,Yes,54
+583,Male,Group D,24,66,76,High School,Yes,No,68
+584,Male,Group E,28,59,84,PhD,Yes,No,82
+585,Female,Group A,8,50,71,Masters,Yes,Yes,57
+586,Male,Group B,28,71,75,Bachelors,No,No,69
+587,Male,Group C,36,75,56,Masters,No,No,78
+588,Female,Group B,26,67,74,Masters,No,Yes,80
+589,Female,Group B,8,99,88,Bachelors,No,Yes,70
+590,Male,Group A,28,63,99,Masters,Yes,No,75
+591,Male,Group B,28,96,50,Masters,No,No,65
+592,Male,Group D,37,78,60,High School,Yes,Yes,76
+593,Female,Group B,36,61,91,Masters,No,No,78
+594,Male,Group C,27,85,94,Masters,No,No,77
+595,Male,Group C,17,84,92,Masters,No,Yes,71
+596,Female,Group E,9,61,65,Masters,No,Yes,44
+597,Female,Group C,33,56,43,Bachelors,Yes,Yes,67
+598,Male,Group B,20,78,73,PhD,No,Yes,67
+599,Female,Group C,13,60,91,High School,No,Yes,71
+600,Female,Group A,28,82,87,Masters,Yes,Yes,84
+601,Male,Group C,29,55,99,Masters,Yes,No,83
+602,Female,Group D,13,96,57,Bachelors,No,No,71
+603,Female,Group A,35,64,79,PhD,Yes,Yes,85
+604,Male,Group E,6,81,74,Masters,Yes,Yes,61
+605,Female,Group D,18,100,80,Bachelors,Yes,No,81
+606,Male,Group B,5,60,68,High School,No,No,42
+607,Male,Group B,25,72,91,High School,Yes,No,72
+608,Female,Group B,2,75,68,Masters,No,Yes,45
+609,Female,Group D,10,83,77,Masters,No,Yes,62
+610,Female,Group D,30,95,81,PhD,No,No,91
+611,Male,Group D,5,83,60,PhD,No,Yes,55
+612,Female,Group A,33,78,81,Masters,Yes,Yes,73
+613,Male,Group A,1,53,52,Bachelors,No,Yes,40
+614,Female,Group B,18,66,88,PhD,Yes,No,79
+615,Female,Group C,32,84,80,Masters,No,No,91
+616,Female,Group B,11,62,56,PhD,Yes,Yes,42
+617,Male,Group E,21,90,95,Masters,No,Yes,81
+618,Female,Group A,26,88,48,High School,Yes,Yes,57
+619,Female,Group D,25,64,80,Masters,No,Yes,73
+620,Male,Group A,22,78,40,High School,No,Yes,65
+621,Male,Group D,27,78,41,PhD,Yes,No,67
+622,Female,Group E,13,60,99,Masters,No,Yes,78
+623,Female,Group E,33,81,87,PhD,No,Yes,88
+624,Female,Group A,34,51,68,High School,No,Yes,71
+625,Male,Group D,35,96,72,Masters,Yes,No,96
+626,Male,Group E,1,63,49,PhD,No,No,40
+627,Male,Group B,21,69,89,High School,No,Yes,73
+628,Male,Group B,6,71,97,PhD,Yes,No,61
+629,Female,Group D,28,60,99,Bachelors,Yes,No,73
+630,Male,Group A,17,76,79,High School,Yes,No,76
+631,Male,Group E,5,52,60,High School,Yes,No,34
+632,Male,Group A,31,66,67,High School,Yes,No,63
+633,Female,Group B,5,93,50,Masters,No,No,54
+634,Female,Group E,38,77,94,Masters,No,Yes,95
+635,Male,Group A,3,78,73,Masters,No,No,46
+636,Male,Group C,23,70,47,Bachelors,Yes,No,58
+637,Female,Group D,37,96,98,Bachelors,No,Yes,91
+638,Female,Group D,37,65,61,High School,Yes,Yes,82
+639,Female,Group C,10,86,47,Bachelors,Yes,Yes,59
+640,Female,Group B,10,69,88,PhD,No,Yes,56
+641,Female,Group E,19,55,54,High School,Yes,No,60
+642,Female,Group D,17,68,56,High School,Yes,No,53
+643,Female,Group C,21,54,99,PhD,No,No,81
+644,Female,Group C,14,52,62,High School,Yes,No,46
+645,Male,Group B,9,50,63,Bachelors,Yes,Yes,43
+646,Male,Group B,1,87,84,Masters,No,No,70
+647,Male,Group A,13,64,58,PhD,Yes,No,50
+648,Male,Group D,4,83,44,Bachelors,Yes,Yes,40
+649,Male,Group A,1,84,71,PhD,No,No,60
+650,Male,Group C,32,98,83,PhD,No,No,82
+651,Female,Group E,34,74,40,High School,No,No,58
+652,Female,Group E,28,73,62,High School,No,No,77
+653,Male,Group B,31,61,76,Bachelors,Yes,Yes,84
+654,Male,Group E,8,67,47,PhD,Yes,Yes,36
+655,Female,Group E,39,64,52,High School,No,Yes,71
+656,Female,Group E,26,93,47,High School,Yes,Yes,70
+657,Female,Group C,34,65,96,PhD,Yes,Yes,89
+658,Male,Group E,3,76,62,Bachelors,No,No,51
+659,Female,Group E,12,57,82,Bachelors,No,No,70
+660,Male,Group E,1,95,40,PhD,Yes,Yes,45
+661,Male,Group A,5,74,84,Bachelors,No,Yes,56
+662,Female,Group C,30,66,90,High School,No,Yes,74
+663,Female,Group B,30,78,63,PhD,No,No,79
+664,Male,Group A,17,57,74,High School,Yes,Yes,69
+665,Female,Group D,23,64,63,Masters,No,No,61
+666,Female,Group C,15,76,56,Masters,Yes,No,60
+667,Male,Group C,37,95,44,Bachelors,Yes,No,77
+668,Female,Group D,21,99,59,Masters,Yes,No,65
+669,Male,Group D,14,56,60,High School,No,Yes,58
+670,Male,Group D,2,52,79,Masters,No,No,57
+671,Female,Group B,11,78,97,High School,No,No,79
+672,Male,Group E,39,93,70,Bachelors,No,Yes,92
+673,Male,Group C,38,73,85,Bachelors,No,No,87
+674,Female,Group E,34,52,75,High School,Yes,No,74
+675,Female,Group E,38,69,50,Masters,Yes,No,80
+676,Female,Group D,34,95,91,Bachelors,Yes,Yes,87
+677,Male,Group B,18,64,54,PhD,No,No,48
+678,Male,Group A,30,74,58,Bachelors,Yes,No,64
+679,Female,Group B,15,79,46,Masters,Yes,Yes,54
+680,Male,Group E,27,63,90,PhD,No,Yes,66
+681,Female,Group B,34,56,67,Masters,No,No,75
+682,Female,Group D,38,66,90,High School,Yes,No,86
+683,Male,Group A,33,93,82,PhD,Yes,Yes,95
+684,Female,Group D,24,69,97,Masters,No,No,86
+685,Male,Group A,15,85,44,PhD,No,Yes,61
+686,Male,Group E,30,58,44,Masters,No,No,67
+687,Female,Group A,17,87,69,PhD,No,Yes,77
+688,Male,Group A,5,97,93,Masters,Yes,No,73
+689,Female,Group A,29,71,71,High School,Yes,Yes,80
+690,Male,Group B,4,51,47,PhD,No,Yes,45
+691,Male,Group B,10,73,49,PhD,Yes,Yes,54
+692,Male,Group E,17,57,77,PhD,Yes,Yes,66
+693,Female,Group A,10,60,86,PhD,No,Yes,53
+694,Male,Group C,17,62,71,High School,Yes,No,57
+695,Female,Group E,20,66,87,PhD,Yes,No,73
+696,Male,Group A,24,57,67,Bachelors,Yes,Yes,55
+697,Male,Group A,5,70,56,High School,No,No,52
+698,Female,Group B,34,67,70,Bachelors,No,No,73
+699,Female,Group E,6,79,47,PhD,Yes,No,44
+700,Female,Group A,2,67,79,Masters,No,No,62
+701,Female,Group A,13,95,64,Bachelors,No,No,66
+702,Female,Group E,11,96,48,PhD,No,No,63
+703,Male,Group C,23,80,41,Bachelors,Yes,Yes,65
+704,Male,Group E,16,87,54,PhD,Yes,No,66
+705,Female,Group E,31,81,89,PhD,No,No,75
+706,Male,Group C,11,60,42,PhD,Yes,No,41
+707,Male,Group E,16,94,88,Masters,Yes,Yes,84
+708,Male,Group A,8,74,75,Bachelors,Yes,No,54
+709,Female,Group E,4,82,43,High School,Yes,No,37
+710,Male,Group C,4,87,53,High School,Yes,No,44
+711,Male,Group D,25,90,80,High School,No,Yes,81
+712,Male,Group E,3,57,80,High School,Yes,No,56
+713,Female,Group B,32,60,64,PhD,Yes,Yes,72
+714,Male,Group A,3,71,97,Bachelors,Yes,No,68
+715,Male,Group A,27,100,94,Bachelors,No,Yes,96
+716,Female,Group B,29,73,89,Masters,No,Yes,81
+717,Female,Group B,32,90,49,Bachelors,No,Yes,64
+718,Male,Group E,19,66,60,Bachelors,Yes,No,58
+719,Male,Group B,21,61,75,Bachelors,No,Yes,64
+720,Female,Group D,5,95,51,Masters,No,Yes,63
+721,Female,Group C,18,81,66,High School,No,Yes,70
+722,Female,Group B,28,64,79,Bachelors,No,Yes,74
+723,Female,Group B,22,65,41,Masters,Yes,No,44
+724,Female,Group D,21,71,93,Masters,No,No,73
+725,Female,Group A,6,77,52,PhD,No,No,41
+726,Female,Group A,1,69,92,Masters,Yes,No,62
+727,Male,Group E,5,82,71,High School,Yes,Yes,49
+728,Female,Group D,12,59,70,Bachelors,No,No,63
+729,Female,Group C,26,89,55,Masters,Yes,Yes,76
+730,Male,Group C,34,81,71,High School,No,No,77
+731,Female,Group D,14,99,71,Masters,Yes,No,75
+732,Female,Group C,26,82,99,Masters,Yes,No,82
+733,Male,Group A,27,51,73,Masters,No,Yes,62
+734,Female,Group C,9,82,50,Masters,Yes,No,48
+735,Male,Group C,26,82,49,Masters,No,No,57
+736,Male,Group D,22,90,54,High School,Yes,No,56
+737,Male,Group D,30,62,56,Bachelors,No,Yes,58
+738,Male,Group C,17,79,79,Bachelors,Yes,No,63
+739,Female,Group B,26,82,57,Bachelors,Yes,No,58
+740,Male,Group D,36,62,94,Bachelors,Yes,Yes,89
+741,Male,Group E,1,75,48,High School,Yes,Yes,36
+742,Female,Group E,8,71,64,PhD,Yes,No,55
+743,Male,Group A,35,88,79,PhD,No,No,83
+744,Male,Group C,15,51,98,High School,Yes,No,64
+745,Male,Group B,22,87,53,High School,No,Yes,59
+746,Male,Group A,14,88,99,Masters,No,Yes,75
+747,Female,Group C,26,75,97,Masters,No,Yes,72
+748,Male,Group D,28,95,64,Masters,Yes,No,70
+749,Female,Group E,23,99,89,Bachelors,No,Yes,76
+750,Female,Group B,14,64,61,Masters,Yes,No,46
+751,Male,Group E,24,83,91,PhD,No,Yes,78
+752,Male,Group D,2,91,69,Bachelors,No,Yes,54
+753,Male,Group C,26,93,59,Masters,No,Yes,63
+754,Male,Group D,14,98,60,Bachelors,No,No,68
+755,Female,Group D,7,89,83,PhD,No,No,68
+756,Female,Group E,3,60,71,Masters,Yes,No,42
+757,Female,Group B,23,52,90,PhD,No,No,65
+758,Male,Group D,18,55,85,PhD,No,Yes,65
+759,Female,Group E,38,58,88,PhD,Yes,No,75
+760,Male,Group B,35,55,95,Masters,Yes,Yes,80
+761,Male,Group C,15,58,60,High School,Yes,No,45
+762,Male,Group C,25,88,74,Masters,No,No,79
+763,Male,Group A,37,80,97,PhD,No,Yes,94
+764,Male,Group E,28,81,71,Masters,No,Yes,77
+765,Female,Group B,10,90,69,PhD,No,No,54
+766,Female,Group D,39,99,94,High School,No,No,100
+767,Male,Group C,17,61,78,Bachelors,No,Yes,71
+768,Female,Group B,39,57,88,High School,Yes,Yes,78
+769,Male,Group E,22,57,51,High School,Yes,Yes,60
+770,Male,Group A,26,99,80,Bachelors,No,Yes,74
+771,Male,Group C,25,77,86,Masters,No,Yes,74
+772,Female,Group B,17,69,57,Bachelors,No,No,63
+773,Male,Group B,13,96,60,Masters,No,No,54
+774,Male,Group B,20,56,52,Masters,No,No,53
+775,Female,Group E,25,60,60,PhD,Yes,No,67
+776,Female,Group E,4,69,47,PhD,Yes,Yes,38
+777,Female,Group E,10,65,85,Bachelors,No,Yes,52
+778,Male,Group D,3,53,79,High School,Yes,Yes,41
+779,Male,Group B,18,55,85,Bachelors,No,No,67
+780,Female,Group C,36,71,46,Masters,No,Yes,72
+781,Male,Group E,22,75,62,PhD,No,Yes,56
+782,Female,Group E,34,52,83,Bachelors,Yes,No,72
+783,Female,Group B,8,90,71,Bachelors,Yes,No,54
+784,Male,Group E,19,91,50,PhD,No,No,60
+785,Male,Group D,37,63,61,PhD,Yes,Yes,76
+786,Female,Group D,6,60,61,PhD,Yes,Yes,43
+787,Female,Group E,26,67,82,Masters,No,No,84
+788,Female,Group B,34,61,64,PhD,Yes,No,67
+789,Female,Group B,6,72,61,High School,Yes,Yes,41
+790,Male,Group B,37,61,67,Bachelors,No,No,81
+791,Female,Group A,33,62,68,PhD,No,Yes,70
+792,Female,Group E,22,74,52,PhD,Yes,No,71
+793,Female,Group B,21,94,57,Masters,No,No,70
+794,Male,Group D,6,100,41,Masters,Yes,No,61
+795,Male,Group C,6,68,68,Bachelors,No,Yes,60
+796,Female,Group C,4,95,60,High School,No,Yes,66
+797,Male,Group B,30,85,54,Bachelors,No,No,79
+798,Male,Group C,11,94,91,PhD,No,Yes,79
+799,Male,Group C,30,57,66,High School,Yes,No,66
+800,Female,Group A,31,78,89,High School,No,No,83
+801,Female,Group D,24,81,70,High School,No,Yes,64
+802,Male,Group D,9,100,54,High School,No,Yes,56
+803,Female,Group A,3,93,90,Bachelors,Yes,Yes,75
+804,Female,Group A,31,67,62,Masters,Yes,Yes,79
+805,Male,Group C,37,55,63,Masters,No,No,78
+806,Male,Group E,36,67,83,PhD,No,Yes,85
+807,Female,Group C,24,68,52,Masters,No,Yes,67
+808,Male,Group A,31,71,61,Masters,No,No,74
+809,Female,Group D,6,86,82,Masters,No,No,72
+810,Female,Group C,2,81,76,Masters,No,No,66
+811,Male,Group E,20,90,100,PhD,Yes,No,87
+812,Female,Group C,28,52,72,Bachelors,No,Yes,60
+813,Female,Group B,11,77,95,High School,No,Yes,72
+814,Male,Group C,4,59,42,Masters,No,No,35
+815,Male,Group A,15,100,93,Bachelors,No,No,86
+816,Male,Group D,6,84,58,Masters,No,Yes,54
+817,Female,Group D,30,78,62,Masters,No,Yes,75
+818,Male,Group A,38,64,68,High School,Yes,Yes,68
+819,Male,Group B,2,82,69,High School,Yes,Yes,61
+820,Male,Group A,15,56,78,High School,Yes,Yes,51
+821,Male,Group C,11,61,83,Masters,Yes,No,60
+822,Female,Group A,8,98,86,Masters,Yes,No,68
+823,Female,Group A,26,79,64,Masters,Yes,No,71
+824,Male,Group B,5,70,76,High School,No,No,61
+825,Female,Group C,6,80,86,PhD,No,Yes,67
+826,Male,Group E,26,73,47,Bachelors,No,No,68
+827,Male,Group E,4,69,81,PhD,No,Yes,63
+828,Female,Group D,19,86,97,Masters,No,Yes,75
+829,Female,Group A,20,53,55,Masters,No,Yes,60
+830,Male,Group D,33,77,47,PhD,Yes,Yes,75
+831,Male,Group B,20,93,40,Masters,No,Yes,57
+832,Female,Group E,12,69,83,Bachelors,Yes,Yes,62
+833,Male,Group A,1,73,44,Masters,Yes,Yes,35
+834,Female,Group B,26,99,42,Bachelors,No,No,61
+835,Male,Group B,14,98,40,PhD,No,Yes,58
+836,Male,Group A,38,100,43,PhD,No,No,78
+837,Female,Group B,37,81,79,Masters,No,No,76
+838,Female,Group A,11,90,74,Bachelors,No,Yes,65
+839,Female,Group A,36,85,71,Masters,No,Yes,91
+840,Female,Group C,13,83,81,High School,No,No,66
+841,Female,Group D,3,85,73,High School,Yes,No,48
+842,Female,Group B,33,51,82,High School,No,No,76
+843,Female,Group B,6,64,64,High School,No,No,43
+844,Male,Group C,10,83,49,Masters,Yes,Yes,46
+845,Male,Group C,5,85,60,High School,No,Yes,60
+846,Male,Group C,23,55,85,Bachelors,No,Yes,73
+847,Female,Group E,10,88,78,PhD,Yes,No,74
+848,Female,Group E,2,91,66,PhD,No,Yes,57
+849,Female,Group E,13,100,66,High School,No,No,75
+850,Male,Group A,2,100,41,High School,No,Yes,54
+851,Female,Group B,20,61,80,High School,No,No,61
+852,Female,Group D,1,52,87,Masters,No,Yes,56
+853,Male,Group A,37,94,52,PhD,No,Yes,80
+854,Female,Group B,9,67,48,High School,Yes,No,54
+855,Male,Group B,17,89,91,Bachelors,No,No,71
+856,Male,Group C,9,70,75,High School,No,No,64
+857,Female,Group C,11,64,61,PhD,Yes,No,42
+858,Female,Group A,15,82,81,High School,Yes,No,68
+859,Female,Group C,24,84,65,PhD,No,Yes,74
+860,Male,Group B,38,75,97,High School,Yes,No,100
+861,Male,Group C,35,57,93,Bachelors,No,Yes,92
+862,Male,Group E,30,85,51,High School,No,Yes,70
+863,Female,Group C,31,97,56,Bachelors,Yes,Yes,78
+864,Female,Group B,5,79,53,Bachelors,No,Yes,43
+865,Female,Group A,14,72,53,High School,No,Yes,44
+866,Female,Group D,11,91,96,Bachelors,Yes,No,76
+867,Male,Group C,9,93,73,Masters,Yes,No,64
+868,Male,Group B,34,63,92,High School,Yes,Yes,89
+869,Male,Group D,12,63,96,High School,Yes,Yes,60
+870,Male,Group D,35,51,59,Bachelors,No,No,71
+871,Female,Group E,35,86,50,Bachelors,Yes,No,72
+872,Female,Group D,1,54,55,High School,Yes,Yes,49
+873,Female,Group B,22,87,90,Masters,Yes,No,89
+874,Male,Group B,29,94,70,Bachelors,Yes,No,87
+875,Male,Group C,8,90,94,Bachelors,Yes,No,79
+876,Female,Group C,11,96,45,PhD,No,Yes,57
+877,Female,Group C,37,63,95,Masters,Yes,No,80
+878,Male,Group D,14,88,58,Masters,No,Yes,60
+879,Female,Group D,30,74,76,High School,Yes,Yes,83
+880,Male,Group E,35,69,97,Masters,Yes,Yes,82
+881,Male,Group C,21,51,43,High School,Yes,Yes,54
+882,Male,Group A,37,88,86,PhD,Yes,Yes,86
+883,Female,Group E,5,55,100,Masters,Yes,No,58
+884,Female,Group A,19,66,43,Bachelors,Yes,Yes,44
+885,Male,Group D,14,74,59,PhD,Yes,Yes,61
+886,Female,Group E,26,77,49,High School,Yes,Yes,68
+887,Male,Group E,4,51,63,PhD,No,No,51
+888,Male,Group B,25,84,93,High School,Yes,No,85
+889,Male,Group D,25,86,74,PhD,No,No,67
+890,Male,Group D,18,54,65,High School,Yes,No,58
+891,Female,Group E,8,50,76,Masters,No,No,50
+892,Male,Group D,39,89,77,Bachelors,Yes,No,85
+893,Male,Group E,14,61,60,High School,Yes,No,52
+894,Female,Group B,32,85,93,PhD,Yes,Yes,90
+895,Male,Group E,38,94,79,High School,No,Yes,97
+896,Male,Group D,33,72,78,High School,No,No,73
+897,Female,Group D,23,96,60,High School,No,Yes,73
+898,Female,Group E,15,80,49,PhD,No,Yes,49
+899,Female,Group E,33,60,77,Bachelors,Yes,No,66
+900,Male,Group E,25,59,85,Masters,Yes,Yes,77
+901,Female,Group C,17,52,43,Bachelors,Yes,Yes,44
+902,Female,Group D,33,63,99,High School,No,No,83
+903,Male,Group D,2,65,96,PhD,Yes,Yes,55
+904,Male,Group C,14,59,84,Bachelors,No,No,62
+905,Male,Group E,39,78,59,High School,No,No,68
+906,Male,Group B,6,59,56,Masters,No,Yes,38
+907,Male,Group E,6,61,94,Masters,No,Yes,63
+908,Female,Group E,3,79,46,Masters,No,Yes,46
+909,Female,Group C,7,90,43,High School,Yes,No,52
+910,Female,Group D,8,50,68,PhD,No,No,40
+911,Male,Group E,15,54,53,Bachelors,No,No,47
+912,Male,Group D,29,69,42,Masters,Yes,Yes,58
+913,Male,Group A,33,57,63,High School,No,Yes,65
+914,Female,Group D,30,92,76,High School,No,No,75
+915,Female,Group B,39,61,55,Bachelors,Yes,Yes,78
+916,Male,Group B,27,50,97,Masters,Yes,Yes,67
+917,Female,Group E,36,69,94,High School,Yes,No,82
+918,Male,Group D,29,77,91,Bachelors,No,No,84
+919,Female,Group E,38,92,43,PhD,Yes,Yes,76
+920,Female,Group C,33,86,95,PhD,Yes,No,100
+921,Female,Group B,37,96,63,PhD,Yes,Yes,81
+922,Male,Group E,27,86,73,Masters,No,No,67
+923,Female,Group C,33,61,69,Bachelors,Yes,No,65
+924,Female,Group E,4,86,57,Bachelors,No,No,62
+925,Male,Group D,22,98,58,High School,No,Yes,70
+926,Female,Group D,2,98,70,High School,Yes,Yes,51
+927,Male,Group D,10,93,99,High School,No,No,78
+928,Male,Group D,5,77,99,Bachelors,No,No,73
+929,Male,Group A,10,96,58,High School,Yes,No,59
+930,Male,Group C,33,64,88,Bachelors,No,Yes,91
+931,Male,Group C,38,55,85,Bachelors,Yes,No,82
+932,Female,Group D,13,93,58,PhD,No,No,66
+933,Male,Group A,31,69,61,High School,No,No,80
+934,Male,Group D,36,99,63,PhD,Yes,No,83
+935,Male,Group A,24,63,84,Masters,Yes,Yes,75
+936,Male,Group D,15,51,51,Masters,No,Yes,50
+937,Female,Group B,29,58,69,Masters,No,No,62
+938,Male,Group B,8,86,97,Bachelors,Yes,Yes,66
+939,Female,Group E,5,69,77,Bachelors,No,Yes,46
+940,Male,Group D,29,75,92,Bachelors,No,Yes,88
+941,Female,Group C,4,78,70,High School,No,No,48
+942,Male,Group E,12,50,75,PhD,No,Yes,58
+943,Male,Group B,2,84,58,Bachelors,Yes,Yes,49
+944,Female,Group D,27,55,87,PhD,Yes,Yes,65
+945,Male,Group E,31,86,84,PhD,Yes,No,76
+946,Female,Group D,36,54,75,PhD,Yes,No,79
+947,Male,Group B,36,82,69,High School,Yes,Yes,76
+948,Female,Group E,26,98,94,High School,Yes,Yes,94
+949,Male,Group B,27,100,88,Masters,No,No,88
+950,Male,Group A,5,63,94,Masters,Yes,No,70
+951,Female,Group B,20,61,72,PhD,No,Yes,63
+952,Male,Group D,11,91,57,Masters,No,Yes,52
+953,Male,Group C,10,69,91,PhD,No,No,60
+954,Male,Group B,38,99,88,High School,Yes,No,85
+955,Male,Group C,6,73,98,High School,No,Yes,75
+956,Male,Group A,8,92,67,High School,Yes,No,66
+957,Male,Group E,23,83,98,Bachelors,No,Yes,86
+958,Female,Group E,26,74,86,PhD,No,Yes,83
+959,Female,Group C,12,99,50,High School,Yes,Yes,56
+960,Female,Group E,26,78,96,PhD,No,No,84
+961,Male,Group B,13,88,99,Masters,No,Yes,86
+962,Female,Group C,18,80,93,Masters,No,Yes,75
+963,Male,Group D,25,96,84,High School,No,No,86
+964,Male,Group B,33,92,72,PhD,Yes,No,81
+965,Male,Group B,12,99,56,High School,No,Yes,53
+966,Male,Group B,36,72,45,Masters,No,Yes,62
+967,Female,Group D,4,93,43,High School,Yes,No,43
+968,Male,Group A,5,87,59,PhD,No,No,50
+969,Female,Group E,37,69,87,Masters,No,No,95
+970,Male,Group C,8,72,86,Bachelors,No,Yes,52
+971,Female,Group A,28,94,66,Masters,No,Yes,73
+972,Female,Group C,31,65,54,Bachelors,Yes,Yes,75
+973,Female,Group E,9,99,45,High School,No,No,56
+974,Female,Group D,29,91,86,High School,Yes,Yes,90
+975,Female,Group B,14,57,53,PhD,No,No,54
+976,Female,Group B,22,99,99,Bachelors,No,Yes,87
+977,Male,Group D,11,70,50,High School,No,No,60
+978,Female,Group A,23,50,78,Bachelors,Yes,Yes,58
+979,Male,Group A,1,57,48,High School,No,Yes,39
+980,Female,Group C,37,78,65,Masters,No,No,75
+981,Male,Group D,21,81,55,High School,Yes,No,56
+982,Female,Group A,26,87,44,PhD,Yes,Yes,68
+983,Female,Group D,36,54,96,Masters,Yes,No,91
+984,Male,Group E,23,96,91,PhD,Yes,No,82
+985,Female,Group B,1,71,100,Masters,No,Yes,62
+986,Female,Group B,15,96,49,Bachelors,No,No,57
+987,Female,Group B,21,83,89,PhD,No,Yes,67
+988,Male,Group D,9,50,42,High School,No,Yes,36
+989,Female,Group D,9,75,52,Bachelors,Yes,No,52
+990,Male,Group C,10,92,82,High School,No,No,61
+991,Female,Group B,26,59,88,Masters,No,Yes,71
+992,Female,Group C,35,79,69,Masters,No,Yes,71
+993,Male,Group B,25,99,93,High School,No,Yes,85
+994,Female,Group C,26,67,84,High School,Yes,Yes,66
+995,Female,Group C,11,66,45,Bachelors,No,Yes,38
+996,Male,Group E,38,75,56,High School,No,Yes,77
+997,Female,Group C,2,57,98,PhD,No,No,62
+998,Male,Group D,7,96,84,PhD,Yes,No,69
+999,Male,Group C,18,89,90,High School,Yes,No,70
+1000,Male,Group B,27,98,92,PhD,No,Yes,85
